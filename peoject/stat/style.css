@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #1e293b, #020617);
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #94a3b8;
+}
+
+nav {
+  margin-top: 30px;
+}
+
+
+#content {
+  padding: 30px;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  display: grid;
+}
+
+.task {
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: #1e293b;
+}
+
+.task.solved {
+  background: #064e3b;
+  color: #a7f3d0;
+}
+
+.btn {
+      position: relative;
+      padding: 10px 20px; 
+      font-size: 14px;
+      color: #dbeafe;
+      border: 1px solid rgba(59, 130, 246, 0.25);
+      border-radius: 8px; 
+      cursor: pointer;
+      background: #0f1e3a; 
+      box-shadow: none; 
+      overflow: hidden;
+      transition: transform 0.25s ease, background 0.25s ease;
+      margin: 0 10px;
+    }
+
+    .btn::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.35);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-10px); 
+      background: #12264d;
+    }
+
+    .btn:hover::before {
+      opacity: 1;
+    }
+
+    .btn span {
+      position: relative;
+      z-index: 1;
+    }
+
+    .btn.secondary {
+      background: #0b244a;
+    }
+
+    .btn.dark {
+      background: #081a33;
+    }
+
+    .btn:active {
+      transform: translateY(0) scale(0.97);
+    }
